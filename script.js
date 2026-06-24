@@ -1,0 +1,1 @@
+document.querySelectorAll('.counter').forEach(c=>{let t=+c.dataset.target,n=0;let i=setInterval(()=>{n++;c.textContent=n;if(n>=t)clearInterval(i)},20)});document.querySelectorAll('.faq-btn').forEach(b=>b.onclick=()=>{let c=b.nextElementSibling;c.style.display=c.style.display==='block'?'none':'block';});
